@@ -1,0 +1,7 @@
+15:30 9.08.2026
+ 
+Hadi bakalım başlayalım derslerimize yuppii. Tasarımları ve yazılımı planlamamız lazım ama süre planlaması değil yapılacaklar belki de milestones şeklinde.
+
+23:07 9.08.2026
+
+ Web öğrenmek için güzel olacak ama desteğe kesinlikle ihtiyacımız olacak. Ya da hiç destek almadan 2 yılda falan bitiririz. Database konusunu halletmek lazım. MS Server'da deneyelim bakalım.
