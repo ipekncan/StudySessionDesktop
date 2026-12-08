@@ -16,4 +16,4 @@ A web-based virtual co-working, task planning, and Pomodoro productivity platfor
 
 ## Collaboration
 
-This project is being built together with **@Refia**. Please be kind to our project, share constructive feedback, and treat our work with care!
+This project is being built together with **@RefiaNurSenyigit**. Please be kind to our project, share constructive feedback, and treat our work with care!
